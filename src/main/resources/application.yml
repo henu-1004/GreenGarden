@@ -15,9 +15,15 @@ spring:
         version: ${version}
     datasource:
          driver-class-name: oracle.jdbc.driver.OracleDriver
+<<<<<<< Updated upstream
          url: ${DB_URL}
          username: ${DB_USERNAME}
          password: ${DB_PASSWORD}
+
+         url: ${DB_URL}
+         username: 
+         password: 
+
     devtools:
         livereload:
             enabled: true
