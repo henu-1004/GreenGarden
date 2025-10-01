@@ -45,7 +45,7 @@
                             </tr>
                         </thead>
                         <tbody id="cart_items">
-                            <tr>
+                            <tr th:each="cart : ${cartList}">
                                 <td class="col-check"><input type="checkbox" class="checkAll"/></td>
                                 <td class="col_item_info">
                                     <div class="product_image">
