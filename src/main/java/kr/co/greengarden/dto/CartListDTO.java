@@ -18,4 +18,17 @@ public class CartListDTO {
     private int discountRate;
     private int point;
     private int deliveryFee;
+
+    public CartListDTO(int quantity, String name, String description, String img1, int price, int discountRate, int point, int deliveryFee) {
+        this.quantity = quantity;
+        this.name = name;
+        this.description = description;
+        this.img1 = img1;
+        this.price = price;
+        this.discountRate = discountRate;
+        this.point = point;
+        this.deliveryFee = deliveryFee;
+    }
+
+    private int originalPrice;
 }
