@@ -82,4 +82,4 @@ spring:
             client-id: ${GOOGLE_CLIENT_ID}
             client-secret: ${GOOGLE_CLIENT_SECRET}
             scope: [ openid, email, profile ]
-            redirect-uri: "http://3.35.197.89.sslip.io:8080/greengarden/login/oauth2/code/google"
+            redirect-uri: "{baseUrl}/login/oauth2/code/google"
